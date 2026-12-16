@@ -1,0 +1,7 @@
+ultralytics==8.4.214
+mediapipe==1.2.3
+opencv-python==5.0.0.93
+opencv-contrib-python==5.0.0.93
+numpy==2.2.6
+torch==2.11.0
+torchvision==0.26.0

@@ -1,0 +1,8 @@
+# Test seti: test videosundan ~1,9 sn arayla alınmış 72 kare (elle düzeltilmiş etiketler)
+# 'path' satırı bilerek yok: klasörler bu dosyanın bulunduğu yere göre çözülür.
+train: images
+val: images
+test: images
+names:
+  0: Spindle
+  1: Turret

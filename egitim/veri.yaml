@@ -1,0 +1,8 @@
+# egit.py için veri tanımı (örnek). Eğitim fotoğrafları pakette yoktur.
+path: veri            # images/{train,val,test} ve labels/{train,val,test} klasörlerini içeren klasör
+train: images/train   # 1.032 fotoğraf
+val: images/val       # 64 fotoğraf
+test: images/test     # 119 fotoğraf (fotoğraf-test kümesi)
+names:
+  0: Spindle
+  1: Turret
